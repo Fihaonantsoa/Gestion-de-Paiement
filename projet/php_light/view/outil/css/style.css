@@ -1,0 +1,10 @@
+.strat{
+  overflow-x: auto;
+}
+.justifier{
+  min-width: 1000px;
+}
+.style{
+  border-radius: 20px;
+  background-color: rgba(255, 0, 0, 0.3);
+}

@@ -1,0 +1,10 @@
+.strat{
+  overflow-x: auto;
+}
+.justifier{
+  min-width: 1000px;
+}
+.style{
+  border-radius: 20px;
+  background: url('../view/outil/img/freetime.webp');
+}
